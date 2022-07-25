@@ -1,0 +1,1 @@
+[Online eLearning Portal](https://byldgroup.com/the-gateway-for-employee-skill-development-online-elearning-portal/) offers individual freedom to learn from anywhere and at any time. This interactive platform makes corporate learning a fun experience.
