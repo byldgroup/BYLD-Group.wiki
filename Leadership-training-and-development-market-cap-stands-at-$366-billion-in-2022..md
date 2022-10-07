@@ -1,0 +1,3 @@
+![Leadership training and development market cap stands at $366 billion in 2022](https://ik.imagekit.io/byld/BYLD/Leadership_training_and_development_market_cap_stands_at__366_billion_in_2022_Q-L7mecSy?ik-sdk-version=javascript-1.4.3&updatedAt=1665055661809)
+
+A growing number of businesses are willingly investing in leadership **[training and development](https://byldgroup.com/)** programs. Know why!
